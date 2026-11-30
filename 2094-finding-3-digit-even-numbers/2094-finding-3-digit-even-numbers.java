@@ -1,7 +1,7 @@
 class Solution {
     public int[] findEvenNumbers(int[] digits) {
         int n=digits.length;
-        Set<Integer> set=new HashSet<>();
+        TreeSet<Integer> set=new TreeSet<>();
         for(int i=0;i<n;i++){
             if(digits[i]==0) continue;
             for(int j=0;j<n;j++){
@@ -18,7 +18,6 @@ class Solution {
         for(int num:set){
             ans[ind++]=num;
         }
-        Arrays.sort(ans);
         return ans;
     }
 }
