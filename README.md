@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2094-finding-3-digit-even-numbers](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2094-finding-3-digit-even-numbers) |
+| [2256-minimum-average-difference](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2256-minimum-average-difference) |
 | [2352-equal-row-and-column-pairs](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2352-equal-row-and-column-pairs) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2256-minimum-average-difference) |
 | [2485-find-the-pivot-integer](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/2485-find-the-pivot-integer) |
 | [3903-smallest-stable-index-i](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/3904-smallest-stable-index-ii) |
