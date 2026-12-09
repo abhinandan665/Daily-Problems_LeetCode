@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0075-sort-colors) |
+| [0118-pascals-triangle](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0118-pascals-triangle) |
 | [0130-surrounded-regions](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0130-surrounded-regions) |
 | [0137-single-number-ii](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0137-single-number-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0055-jump-game](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0055-jump-game) |
+| [0118-pascals-triangle](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0118-pascals-triangle) |
 | [0396-rotate-function](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0396-rotate-function) |
 | [0486-predict-the-winner](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0509-fibonacci-number) |
