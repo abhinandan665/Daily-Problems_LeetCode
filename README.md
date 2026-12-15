@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0118-pascals-triangle) |
 | [0130-surrounded-regions](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0130-surrounded-regions) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0001-two-sum) |
+| [0073-set-matrix-zeroes](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0500-keyboard-row](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0645-set-mismatch) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0130-surrounded-regions](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0130-surrounded-regions) |
 | [0542-01-matrix](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0994-rotting-oranges) |
