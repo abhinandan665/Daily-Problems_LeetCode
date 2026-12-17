@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0020-valid-parentheses) |
+| [0058-length-of-last-word](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0058-length-of-last-word) |
 | [0500-keyboard-row](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0500-keyboard-row) |
 | [0771-jewels-and-stones](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0771-jewels-and-stones) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/abhinandan665/Daily-Problems_LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
