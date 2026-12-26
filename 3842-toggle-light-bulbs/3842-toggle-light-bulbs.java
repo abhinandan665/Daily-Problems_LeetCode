@@ -1,20 +1,12 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
-        Collections.sort(bulbs);
+        boolean[] arr=new boolean[101];
+        for(int num:bulbs){
+            arr[num]=!arr[num];
+        }
         List<Integer> ans=new ArrayList<>();
-        int n=bulbs.size();
-        if(n==0) return ans;
-        int i=0;
-        while(i<n){
-            int num=bulbs.get(i);
-            int j=i+1;
-            int cnt=1;
-            while(j<n && num==bulbs.get(j)){
-                cnt++;
-                j++;
-            }
-            if(cnt%2!=0) ans.add(num);
-            i=i+cnt;
+        for(int i=0;i<101;i++){
+            if(arr[i]) ans.add(i);
         }
         return ans;
     }
