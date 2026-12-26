@@ -4,10 +4,6 @@ class Solution {
         List<Integer> ans=new ArrayList<>();
         int n=bulbs.size();
         if(n==0) return ans;
-        if(n==1){
-            ans.add(bulbs.get(0));
-            return ans;
-        } 
         int i=0;
         while(i<n){
             int num=bulbs.get(i);
